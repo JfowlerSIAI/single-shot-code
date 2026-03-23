@@ -1,0 +1,25 @@
+# Workflow outputs (generated projects, run artifacts)
+outputs/runs/*
+!outputs/runs/.gitkeep
+outputs/finals/*
+!outputs/finals/.gitkeep
+outputs/run-log.jsonl
+
+# OS and editor
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Generated project artifacts (may end up in run dirs)
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+*.egg-info/
