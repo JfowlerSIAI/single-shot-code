@@ -3,7 +3,7 @@ name: single-shot-code
 description: Produces working, tested, audited code projects from natural language descriptions
 schedule: null
 human_in_loop: when_needed
-default_codex_models: [gpt-5.3-codex, gpt-5.4]
+default_openai_models: [gpt-5.5, gpt-5.4]
 default_gemini_model: gemini-3.1-pro-preview
 ---
 

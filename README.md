@@ -9,7 +9,7 @@ A 9-step workflow that uses tri-model convergence (identical prompts to three LL
 **Key design decisions:**
 - **Scope is sacred.** Locked at pre-flight, threaded through every step, verified at audit. If it wasn't requested, it doesn't get built.
 - **Simplicity over completeness.** A working 50-line script beats a 500-line "properly engineered" project. Vanilla over framework, inline over abstracted, fewer files over more.
-- **Tri-model convergence.** Same prompt to gpt-5.3-codex + gpt-5.4 + gemini-3.1-pro-preview. Three implementations merged into one. Three audits converged into one fix pass.
+- **Tri-model convergence.** Same prompt to gpt-5.5 + gpt-5.4 + gemini-3.1-pro-preview. Three implementations merged into one. Three audits converged into one fix pass.
 - **Test what matters.** Acceptance criteria only — not test infrastructure. Tier 1 (static), Tier 2 (runtime), Tier 3 (interaction testing with Puppeteer for UI projects).
 - **Audit for subtraction.** The audit step removes code at least as often as it adds. Scope creep is the primary failure mode.
 
@@ -178,7 +178,7 @@ If the gate fails after fixes, up to 2 additional fix rounds. If still failing, 
 Edit the frontmatter in `workflow.md`:
 
 ```yaml
-default_codex_models: [gpt-5.3-codex, gpt-5.4]
+default_openai_models: [gpt-5.5, gpt-5.4]
 default_gemini_model: gemini-3.1-pro-preview
 ```
 

@@ -28,7 +28,7 @@ The simplification step (Step 4) exists solely to cut. If the plan coming out of
 
 ## File Envelope Format
 
-Step 5 (Implementation) produces code as structured documents, not files. This avoids tri-model processes (two Codex + Gemini) fighting over the filesystem and lets the orchestrator merge before anything hits disk.
+Step 5 (Implementation) produces code as structured documents, not files. This avoids tri-model processes (two OpenAI + Gemini) fighting over the filesystem and lets the orchestrator merge before anything hits disk.
 
 The strict format:
 ```
@@ -102,7 +102,7 @@ Two snapshots are produced during execution:
 - **Step 6** produces `step-6/project-snapshot.md` — the initial merged project.
 - **Step 7** regenerates it as `step-7/project-snapshot.md` — the post-test/fix state.
 
-Step 8 (audit) consumes the Step 7 snapshot, which reflects any fixes applied during testing. The orchestrator inlines it into the audit prompt so all three models (Codex + Gemini) can review without filesystem access.
+Step 8 (audit) consumes the Step 7 snapshot, which reflects any fixes applied during testing. The orchestrator inlines it into the audit prompt so all three models (OpenAI + Gemini) can review without filesystem access.
 
 ## Plan-Provided Mode
 
